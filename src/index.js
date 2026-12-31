@@ -1,0 +1,1 @@
+export default { async fetch(req){ return new Response(`<!doctype html><meta charset="utf-8"><title>Blind screen</title><p>Offline starter. Full page: <a href="https://kolwqaj9-cpu.github.io/statutory-due-diligence-starter/">demo</a></p>`, {headers:{"content-type":"text/html"}}); } };
